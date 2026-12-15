@@ -1,5 +1,7 @@
 # Restful Booker API Tests
 
+[![API Tests](https://github.com/maayant82/restful-booker-api-tests/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/maayant82/restful-booker-api-tests/actions/workflows/tests.yml)
+
 Automated API tests for [Restful Booker](https://restful-booker.herokuapp.com), a demo hotel booking API, written with Python, requests and pytest.
 
 API documentation: https://restful-booker.herokuapp.com/apidoc/index.html
@@ -7,11 +9,12 @@ API documentation: https://restful-booker.herokuapp.com/apidoc/index.html
 ## Project structure
 
 ```
-api/booking_client.py      API client: sends the requests
-tests/test_get_booking.py  The GetBooking tests
-conftest.py                Shared setup: token, test data, new booking, cleanup
-pytest.ini                 pytest settings
-requirements.txt           Python packages to install
+api/booking_client.py        API client: sends the requests
+tests/test_get_booking.py    The GetBooking tests
+conftest.py                  Shared setup: token, test data, new booking, cleanup
+pytest.ini                   pytest settings
+.github/workflows/tests.yml  CI: runs the tests on GitHub
+requirements.txt             Python packages to install
 ```
 
 ## Setup (macOS / Linux)
@@ -33,6 +36,10 @@ Show the reason for expected failures:
 ```bash
 pytest -v -rx
 ```
+
+## Continuous integration
+
+GitHub Actions runs all the tests on every push to `main`, on every pull request to `main`, and manually from the Actions tab. The badge at the top shows the latest result on `main`.
 
 ## Test data
 
