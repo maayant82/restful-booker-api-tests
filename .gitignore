@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Python and pytest cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
